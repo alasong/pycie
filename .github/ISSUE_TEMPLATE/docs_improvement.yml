@@ -1,0 +1,23 @@
+name: Documentation Improvement
+description: Report missing or unclear documentation
+title: "docs: "
+labels: ["documentation"]
+body:
+  - type: dropdown
+    id: doc-type
+    attributes:
+      label: Documentation Type
+      options:
+        - README
+        - API Reference
+        - Tutorial/Example
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What needs to be improved? Include links or file paths if possible.
+    validations:
+      required: true
